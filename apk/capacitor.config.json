@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.rasaildawiyya",
+  "appName": "Recueil d'épîtres",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
